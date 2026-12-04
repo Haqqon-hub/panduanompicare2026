@@ -3,7 +3,7 @@
 Baca file ini sebelum menulis kode di repositori ini.
 
 ## Proyek
-CekDapur: web app pelaporan & pemantauan keamanan pangan dapur MBG untuk lomba Web Application TECHCOMFEST 2027 (Sub-tema 1, SDG 16). Detail ada di `docs/`.
+OmpiCare: web app pelaporan & pemantauan keamanan pangan dapur MBG untuk lomba Web Application TECHCOMFEST 2027 (Sub-tema 1, SDG 16). Detail ada di `docs/`.
 
 ## Stack
 Next.js 15 App Router + TypeScript (strict) · Tailwind CSS · Supabase (Postgres, Auth, Storage, RLS) · Leaflet · Recharts · react-hook-form + zod · lucide-react.
