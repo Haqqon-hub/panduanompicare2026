@@ -1,4 +1,4 @@
-# Arsitektur — CekDapur
+# Arsitektur — OmpiCare
 
 ## 1. Gambaran Umum
 
@@ -38,7 +38,7 @@
 ## 3. Struktur Folder
 
 ```
-cekdapur/
+OmpiCare/
 ├── app/
 │   ├── (public)/
 │   │   ├── page.tsx                 # Beranda: hero, bento, peta mini, feed
