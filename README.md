@@ -1,4 +1,4 @@
-# CekDapur
+# OmpiCare
 
 > Platform pelaporan dan pemantauan keamanan pangan dapur Makan Bergizi Gratis (MBG) yang terverifikasi, berjenjang, dan transparan.
 
@@ -6,7 +6,7 @@
 **Sub-tema:** 1 — Smart Governance & Public Service
 **SDG:** 16 — Peace, Justice, and Strong Institutions
 
-🔗 **Web:** `https://cekdapur.vercel.app` *(ganti dengan tautan hosting)*
+🔗 **Web:** `https://OmpiCare.vercel.app` *(ganti dengan tautan hosting)*
 🎬 **Video demo:** `https://drive.google.com/...` *(ganti, pastikan akses viewer)*
 
 ---
@@ -24,7 +24,7 @@ Penjelasan lengkap dan sumbernya ada di [`docs/PRD.md`](docs/PRD.md).
 
 ## Solusi
 
-CekDapur mengubah laporan yang tercecer menjadi **data terverifikasi yang terpetakan**, dengan empat prinsip:
+OmpiCare mengubah laporan yang tercecer menjadi **data terverifikasi yang terpetakan**, dengan empat prinsip:
 
 1. **Verifikasi berjenjang.** Nama dapur hanya tampil ke publik setelah laporan dikonfirmasi pihak terverifikasi (sekolah atau Puskesmas), bukan hanya berdasarkan klaim satu orang.
 2. **Peringatan antar-sekolah.** Jika muncul sinyal insiden pada satu dapur, semua sekolah lain yang dilayani dapur tersebut mendapat peringatan untuk memeriksa menu sebelum dibagikan.
@@ -57,8 +57,8 @@ Detail arsitektur ada di [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), dan ske
 ## Menjalankan Secara Lokal
 
 ```bash
-git clone https://github.com/<tim>/cekdapur.git
-cd cekdapur
+git clone https://github.com/<tim>/OmpiCare.git
+cd OmpiCare
 npm install
 cp .env.example .env.local   # isi kredensial Supabase
 npx supabase db push         # jalankan migrasi
@@ -78,10 +78,10 @@ SUPABASE_SERVICE_ROLE_KEY=      # hanya di server, jangan di-commit
 
 | Peran | Email | Keterangan |
 |---|---|---|
-| Admin | `admin@demo.cekdapur.id` | Verifikasi & tindak lanjut |
-| Sekolah | `sdn01@demo.cekdapur.id` | Konfirmasi laporan |
-| SPPG | `sppg01@demo.cekdapur.id` | Hak jawab |
-| Orang tua | `ortu@demo.cekdapur.id` | Membuat laporan |
+| Admin | `admin@demo.OmpiCare.id` | Verifikasi & tindak lanjut |
+| Sekolah | `sdn01@demo.OmpiCare.id` | Konfirmasi laporan |
+| SPPG | `sppg01@demo.OmpiCare.id` | Hak jawab |
+| Orang tua | `ortu@demo.OmpiCare.id` | Membuat laporan |
 
 *Kata sandi demo dibagikan di kolom deskripsi pengumpulan, tidak ditulis di repositori publik.*
 
