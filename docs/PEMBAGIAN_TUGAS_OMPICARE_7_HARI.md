@@ -42,9 +42,9 @@ Isi nama asli anggota pada kolom nama sebelum mulai bekerja.
 
 | Anggota | Nama | Peran utama | Tanggung jawab akhir |
 |---|---|---|---|
-| **Anggota 1** | `[Nama Anggota 1]` | Frontend publik dan dashboard sekolah | Semua halaman publik, formulir laporan, peta, pelacakan, profil SPPG, dan dashboard sekolah berjalan serta responsif. |
-| **Anggota 2** | `[Nama Anggota 2]` | Backend, database, autentikasi, dan keamanan | Database, seed, RLS, API, autentikasi/peran demo, penyimpanan bukti, ekspor data, dan integrasi server berjalan. |
-| **Anggota 3** | `[Nama Anggota 3]` | Logika bisnis, dashboard SPPG/admin, pengujian, dan rilis | Skoring, klaster, level kasus, reputasi/kepercayaan, peringatan, hak jawab, moderasi, dashboard admin/SPPG, pengujian, serta kesiapan demo. |
+| **Anggota 1** | `AZHAD` | Frontend publik dan dashboard sekolah | Semua halaman publik, formulir laporan, peta, pelacakan, profil SPPG, dan dashboard sekolah berjalan serta responsif. |
+| **Anggota 2** | `ZIA` | Backend, database, autentikasi, dan keamanan | Database, seed, RLS, API, autentikasi/peran demo, penyimpanan bukti, ekspor data, dan integrasi server berjalan. |
+| **Anggota 3** | `ABINAYA` | Logika bisnis, dashboard SPPG/admin, pengujian, dan rilis | Skoring, klaster, level kasus, reputasi/kepercayaan, peringatan, hak jawab, moderasi, dashboard admin/SPPG, pengujian, serta kesiapan demo. |
 
 ### Aturan kepemilikan pekerjaan
 
