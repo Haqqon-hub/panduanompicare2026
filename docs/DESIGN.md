@@ -1,4 +1,4 @@
-# Design System & Panduan UI/UX — CekDapur
+# Design System & Panduan UI/UX — OmpiCare
 
 Gunakan dokumen ini sebagai referensi utama saat merancang antarmuka di Figma maupun saat menulis kode frontend (Next.js + Tailwind CSS).
 
@@ -14,7 +14,7 @@ Gunakan dokumen ini sebagai referensi utama saat merancang antarmuka di Figma ma
 
 ## 1. Master Prompt (Siap Pakai untuk AI / Designer)
 
-> "Rancang UI/UX web app responsif (*mobile-first*) bernama **CekDapur**, platform pelaporan dan pemantauan keamanan pangan dapur program Makan Bergizi Gratis (MBG). Gaya visual **Clean Civic-Tech dengan Modern Bento Grid**: bersih, higienis, dan tepercaya seperti platform transparansi publik modern, tetapi tetap ramah untuk orang tua, guru, dan siswa, tanpa kesan birokrasi yang kaku dan tanpa kesan sensasional atau menakut-nakuti.
+> "Rancang UI/UX web app responsif (*mobile-first*) bernama **OmpiCare**, platform pelaporan dan pemantauan keamanan pangan dapur program Makan Bergizi Gratis (MBG). Gaya visual **Clean Civic-Tech dengan Modern Bento Grid**: bersih, higienis, dan tepercaya seperti platform transparansi publik modern, tetapi tetap ramah untuk orang tua, guru, dan siswa, tanpa kesan birokrasi yang kaku dan tanpa kesan sensasional atau menakut-nakuti.
 >
 > **Palet:** Emerald untuk status aman/terverifikasi (teks `#047857`, aksen `#10B981`). Amber `#F59E0B` untuk tombol aksi utama dengan teks gelap `#0F172A`. Merah `#B91C1C` untuk status terkonfirmasi/darurat. Orange `#C2410C` untuk status waspada. Slate `#64748B` untuk status sinyal yang sedang dicek. Latar `#F8FAFC` dengan kartu putih ber-border `#E2E8F0`. Teks `#0F172A` dan `#475569`.
 >
@@ -147,7 +147,7 @@ theme: {
 | Status hari ini | Jumlah per level dengan ikon | 1×1 |
 | Apresiasi terbaru | Kutipan singkat laporan positif | 2×1 |
 
-Semua angka diberi label sumber: "Data simulasi CekDapur".
+Semua angka diberi label sumber: "Data simulasi OmpiCare".
 
 ### 4.3 Peta Pemantauan
 - Leaflet + OpenStreetMap. Penanda dapur memakai warna + bentuk sesuai level (§3B).
