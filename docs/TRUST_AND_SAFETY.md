@@ -1,6 +1,6 @@
-# Trust & Safety — CekDapur
+# Trust & Safety — OmpiCare
 
-Dokumen ini menjelaskan bagaimana CekDapur menahan manipulasi, melindungi pelapor, berlaku adil kepada dapur SPPG, dan mematuhi perlindungan data.
+Dokumen ini menjelaskan bagaimana OmpiCare menahan manipulasi, melindungi pelapor, berlaku adil kepada dapur SPPG, dan mematuhi perlindungan data.
 
 > **Prinsip:** tidak ada sistem yang 100% kebal manipulasi. Targetnya adalah membuat manipulasi **mahal, lambat, dan ketahuan**.
 
