@@ -1,4 +1,4 @@
-# Skema Database — CekDapur
+# Skema Database — OmpiCare
 
 PostgreSQL di Supabase. Semua tabel memakai Row Level Security (RLS).
 
