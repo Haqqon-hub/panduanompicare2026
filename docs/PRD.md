@@ -1,8 +1,8 @@
-# Product Requirements Document — CekDapur
+# Product Requirements Document — OmpiCare
 
 ## 1. Ringkasan
 
-CekDapur adalah web application untuk melaporkan, memverifikasi, dan memantau insiden keamanan pangan di dapur Satuan Pelayanan Pemenuhan Gizi (SPPG) program Makan Bergizi Gratis (MBG). Platform ini menghubungkan orang tua, siswa, guru, sekolah, Puskesmas, dapur SPPG, dan pengawas dalam satu alur yang terverifikasi dan transparan.
+OmpiCare adalah web application untuk melaporkan, memverifikasi, dan memantau insiden keamanan pangan di dapur Satuan Pelayanan Pemenuhan Gizi (SPPG) program Makan Bergizi Gratis (MBG). Platform ini menghubungkan orang tua, siswa, guru, sekolah, Puskesmas, dapur SPPG, dan pengawas dalam satu alur yang terverifikasi dan transparan.
 
 **Sub-tema:** Smart Governance & Public Service (SDG 16)
 
@@ -44,13 +44,13 @@ CekDapur adalah web application untuk melaporkan, memverifikasi, dan memantau in
 | M6 | Verifikasi berjenjang, bobot laporan, hak jawab SPPG | Tahan manipulasi dan adil |
 
 **Pernyataan nilai:**
-> CekDapur tidak menggantikan pengawasan pemerintah. CekDapur mempercepatnya: dari laporan tercecer menjadi data terpetakan, dari kasus yang baru ketahuan setelah viral menjadi peringatan dini, dan dari tindak lanjut tertutup menjadi timeline yang bisa dipantau publik.
+> OmpiCare tidak menggantikan pengawasan pemerintah. OmpiCare mempercepatnya: dari laporan tercecer menjadi data terpetakan, dari kasus yang baru ketahuan setelah viral menjadi peringatan dini, dan dari tindak lanjut tertutup menjadi timeline yang bisa dipantau publik.
 
-**Batasan yang diakui:** CekDapur tidak mencegah kontaminasi secara langsung dan tidak menggantikan uji laboratorium. CekDapur mempercepat informasi, verifikasi, dan akuntabilitas.
+**Batasan yang diakui:** OmpiCare tidak mencegah kontaminasi secara langsung dan tidak menggantikan uji laboratorium. OmpiCare mempercepat informasi, verifikasi, dan akuntabilitas.
 
 ## 6. Mengapa Tidak Cukup Lewat Media Sosial?
 
-| Aspek | Media sosial | Kanal pengaduan umum | CekDapur |
+| Aspek | Media sosial | Kanal pengaduan umum | OmpiCare |
 |---|---|---|---|
 | Data terstruktur | ✗ | Sebagian | ✓ |
 | Verifikasi pelapor | ✗ | Sebagian | ✓ Berjenjang |
