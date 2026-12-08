@@ -111,6 +111,6 @@ Tim menggunakan asisten AI untuk membantu riset, penyusunan dokumentasi, dan seb
 
 | Nama | Peran |
 |---|---|
-| ... | Ketua / Full-stack |
-| ... | Frontend & UI/UX |
-| ... | Backend & Database |
+| Abinaya | Ketua / Full-stack |
+| Azhad | Frontend & UI/UX |
+| Zia | Backend & Database |
